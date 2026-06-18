@@ -1,0 +1,15 @@
+# Python venv for this trial
+.venv/
+
+# Python noise
+__pycache__/
+*.egg-info/
+*.pyc
+
+# dflash benchmark dataset cache (auto-downloaded JSONL)
+cache/
+vendor/dflash/cache/
+
+# Local run output
+runs/
+*.log
