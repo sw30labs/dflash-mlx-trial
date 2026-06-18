@@ -13,3 +13,4 @@ vendor/dflash/cache/
 # Local run output
 runs/
 *.log
+vendor/dflash/.git/
